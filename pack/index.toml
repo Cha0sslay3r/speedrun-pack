@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/jade/jade.json"
+hash = "1ca9f85920b01d55a3ab38c996a809360335ca85a01663e34852e150e73ce8ce"
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "cf920ca5d3cebd598fde2ed7467dcb69e086c6ecb9ce73791b83aac457122afa"
 metafile = true
@@ -152,5 +156,5 @@ preserve = true
 
 [[files]]
 file = "servers.dat"
-hash = "7d7afb9294db7b280c65a47cc128156f0f24b3b820f09461065c3701708b5192"
+hash = "a00e4c0548bc29144533de601726f0816d9d99771da22facdab92dab0e564854"
 preserve = true
