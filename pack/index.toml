@@ -1,0 +1,156 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "cf920ca5d3cebd598fde2ed7467dcb69e086c6ecb9ce73791b83aac457122afa"
+metafile = true
+
+[[files]]
+file = "mods/betterpingdisplay.pw.toml"
+hash = "6ab1b27d4c9d13d05cf4435311d794a685bb7ae70596eec0360fa4e9de505e08"
+metafile = true
+
+[[files]]
+file = "mods/chat-heads.pw.toml"
+hash = "6fbd63ad33440b574f62383bc462a6f03a0248f8e5657a149173e4bfab11fc34"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "d999ba34ef96fa07e1c2f8a181023a53d6965e407e01782cca4a04ea42fd25a4"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "847ffe72cd2164b64b975dd571a0d3305cd2243eb9aee1a78b29517e7793a694"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "cd1a4bb59d3b8be5cb7782604cafe116488bb2756e28998211f6be731ae186e0"
+metafile = true
+
+[[files]]
+file = "mods/enchantment-descriptions.pw.toml"
+hash = "8f96eb9a015869c22e526f170dc4e329662d24ebbf49f70cf34d19fe241dbcb4"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "a1cf93ccd9c3890aca74a76e9817fd7dad578843d3aef4fef1591c7e7481f447"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "ff4e9fa48343eb3be0479c4fce3cc13f2438cb25c658e6f756446a6f34536d47"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "9e28c402bd0f43042deaa72b6565458dd9a36091210f24f3ea6fb53c4fc1a845"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "efee731d2b7209b53c9165c0587db88ae45df8e5d9b1bc2491261ad35a342064"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "f99dec2664beae5cacb85e5de390cbba2f8d11a9dc9f25b6ff5166362a0d6eea"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "3488d5ba67ddfcb84fc263a34d71036acdb39da915b7a4abc4faf30dfe4cfb98"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "6a63e2d5224999b41db3ad5ffc07e303a99c23c09c33263499498334cc38b78c"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "542b8846174886c19f279aa9c0b3849c4c2b5c62a9f9c8619c76c9b7f08ca8be"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "a05afa2a5f44d7fe8f708aa9721046889c0508d28606916661e5a7d04284c2be"
+metafile = true
+
+[[files]]
+file = "mods/moreculling.pw.toml"
+hash = "dfcf91b106c38b6ef4278c85701019124ae22ac28d5cfa5d94ea94db352f5e7a"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "d7f3eecd06c8b5854433822ea1f988cd912ce7b804036649c23eb81f7604b1b2"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "cdf0c033564db5f0fd08dbcd4106825c23bb61ed087a4c0478ab7fd83cf1d3b7"
+metafile = true
+
+[[files]]
+file = "mods/prickle.pw.toml"
+hash = "e6a96e834bc4a7e4564c87c60eeb33768347f7111bfa58a7f88db4ce436aa027"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "9b2c2f1cb51b75d3c5f6a17c0d0d26dcd07152e971e25e401aa75dbed21fffeb"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "469f776ea921b2a690104fabe66543b8bb9aac64ab6ebafb239a73b251ece0a3"
+metafile = true
+
+[[files]]
+file = "mods/shulkerboxtooltip.pw.toml"
+hash = "be0c45a05d03908ad373147b6baad719430cc7d9c7808bb791cea1990b914285"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "88ab566fc853b28d5f987481b63e1290d0e037bfa207f1bed750f62a87cc9a13"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "a89855eab4111650e6dacc9df780630f8ea81f91caf938f4d2ed8ab7151d08da"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "acba933fa83c639a567ed63cc3117581cdf8cb1c92c22c23087bcaddccd9f6ae"
+metafile = true
+
+[[files]]
+file = "mods/status-effect-bars.pw.toml"
+hash = "02a16bf2b90de150365290e069e322626f00ecd081d47ea501f3c7efcc5d6a6a"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "ebf7d14e99223abe05ee050eb91887f945c9ae03fdc0a6ef95d26ecde975acb9"
+metafile = true
+
+[[files]]
+file = "mods/zoomify.pw.toml"
+hash = "e1d5071a1b109f1deab9323c3410c5077b4e8721c6a83eb30c76d92e756ee36e"
+metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "733480f6cf386b9e8be5bf23f5cf0cf5127e538ce165ae0a6b3045837cbd64cb"
+preserve = true
+
+[[files]]
+file = "servers.dat"
+hash = "7d7afb9294db7b280c65a47cc128156f0f24b3b820f09461065c3701708b5192"
+preserve = true

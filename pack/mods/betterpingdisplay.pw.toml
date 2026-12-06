@@ -1,0 +1,12 @@
+name = "betterpingdisplay"
+filename = "betterpingdisplay-1.0.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/wvAlte8d/versions/I4rUBlSj/betterpingdisplay-1.0.3.jar"
+hash-format = "sha512"
+hash = "b57cbd592ba0e2015b62a51444e10f418b7debebad0fc490e89f71a59908222216915010d9530dd7de9820e225d3ee10157eb1ff92cc3b1c05d906a32056ce36"
+
+[update.modrinth]
+mod-id = "wvAlte8d"
+version = "I4rUBlSj"
