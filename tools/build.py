@@ -42,7 +42,7 @@ open(os.path.join(OUT,'pack.toml'),'w').write('name = "Speedrun Server"\nauthor 
 URL=RAW+'/pack/pack.toml'
 cfg='\n'.join(['[General]','ConfigVersion=1.2','InstanceType=OneSix','name=Speedrun Server','iconKey=default',
  'notes=Updates itself every time you press Play.','OverrideMemory=true','MinMemAlloc=1024','MaxMemAlloc=4096','OverrideCommands=true',
- 'PreLaunchCommand="\\"$INST_JAVA\\" -jar packwiz-installer-bootstrap.jar %s"'%URL,''])
+ 'PreLaunchCommand="\\"$INST_JAVA\\" -jar packwiz-installer-bootstrap.jar -g %s"'%URL,''])
 pk={'components':[{'uid':'net.minecraft','version':'26.3','important':True},{'uid':'net.fabricmc.fabric-loader','version':'0.20.1'}],'formatVersion':1}
 with zipfile.ZipFile(os.path.join(R,'prism','Speedrun-Server-Prism.zip'),'w',zipfile.ZIP_DEFLATED) as z:
     z.writestr('instance.cfg',cfg); z.writestr('mmc-pack.json',json.dumps(pk,indent=2))
