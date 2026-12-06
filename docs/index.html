@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join the Speedrun</title>
+<meta name="description" content="Three steps to join the speedrun server.">
+<style>
+  :root { --bg:#120d1f; --card:#1e1733; --ink:#f1ecff; --mute:#b3a8d1; --gold:#f2c14e; --purple:#9b6cff; --ok:#58c48a; --code:#0e0a19; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(1000px 500px at 50% -10%, #2d2156 0%, var(--bg) 60%); background-color:var(--bg); color:var(--ink);
+         font:17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:640px; margin:0 auto; padding:44px 16px 64px; }
+  h1 { font-size:clamp(30px,7vw,46px); margin:0 0 6px; }
+  h1 span { color:var(--gold); }
+  .tag { color:var(--mute); margin:0 0 22px; }
+  .card { background:var(--card); border:1px solid #352a58; border-radius:16px; padding:22px; margin-bottom:14px; }
+  .step { display:flex; gap:14px; }
+  .n { flex:none; width:36px; height:36px; border-radius:50%; background:var(--purple); color:#fff; font-weight:800; font-size:18px; display:grid; place-items:center; }
+  h2 { font-size:21px; margin:4px 0 8px; }
+  p { margin:0 0 8px; }
+  .btn { display:inline-block; margin:4px 0 8px; padding:14px 22px; border-radius:12px; border:0; background:var(--gold); color:#2a1c00;
+         font:700 17px/1 inherit; font-family:inherit; text-decoration:none; cursor:pointer; }
+  .btn.done { background:var(--ok); color:#062314; }
+  .small { color:var(--mute); font-size:15px; }
+  .small a { color:var(--purple); cursor:pointer; }
+  b { color:var(--ink); }
+  .addr { display:inline-block; background:var(--code); border:1px solid #3b2f63; border-radius:8px; padding:4px 10px; font:15px ui-monospace, Menlo, Consolas, monospace; }
+  footer { margin-top:22px; font-size:14px; color:var(--mute); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Join the <span>Speedrun</span></h1>
+  <p class="tag">3 steps. About 5 minutes the first time.</p>
+
+  <section class="card"><div class="step"><div class="n">1</div><div>
+    <h2>Get Prism Launcher</h2>
+    <a class="btn" id="dl" href="https://prismlauncher.org/download/">Download for Mac</a>
+    <p id="how-mac">Open it, drag <b>Prism Launcher</b> into <b>Applications</b>, then open it.</p>
+    <p id="how-win" hidden>Open it and click <b>Next</b> until it's done. Blue warning? Click <b>More info → Run anyway</b>.</p>
+    <p>First time? Say <b>yes</b> when it asks to download Java, then sign in: <b>top right → Accounts → Add Microsoft</b>.</p>
+    <p class="small">Not on <span id="osname">Mac</span>? <a onclick="show(cur === 'mac' ? 'win' : 'mac')">Show <span id="other">Windows</span> instead</a></p>
+  </div></div></section>
+
+  <section class="card"><div class="step"><div class="n">2</div><div>
+    <h2>Add the pack</h2>
+    <button class="btn" id="cp" onclick="cp()">Copy pack link</button>
+    <p>In Prism: <b>Add Instance</b> → <b>Import</b> → paste (<b id="paste">⌘ V</b>) → <b>OK</b>.</p>
+  </div></div></section>
+
+  <section class="card"><div class="step"><div class="n">3</div><div>
+    <h2>Play</h2>
+    <p>Click <b>Speedrun Server</b> → <b>Launch</b> → <b>Multiplayer</b>. The server is already in your list.</p>
+    <p class="small">Not there? Add it yourself: <span class="addr">mcgraw-entered.tun.ply.gg</span></p>
+  </div></div></section>
+
+  <footer>Stuck on Java? In Prism: Settings → Java → Auto-detect, or let it download Java 25.</footer>
+</main>
+<script>
+  const PACK = 'https://raw.githubusercontent.com/Cha0sslay3r/speedrun-pack/main/prism/Speedrun-Server-Prism.zip';
+  const LINKS = { mac: 'https://prismlauncher.org/download/macos/', win: 'https://prismlauncher.org/download/windows/' };
+  let cur = 'mac';
+  function show(os) {
+    cur = os;
+    document.getElementById('osname').textContent = os === 'mac' ? 'Mac' : 'Windows';
+    document.getElementById('other').textContent = os === 'mac' ? 'Windows' : 'Mac';
+    document.getElementById('how-mac').hidden = os !== 'mac';
+    document.getElementById('how-win').hidden = os !== 'win';
+    document.getElementById('paste').textContent = os === 'mac' ? '⌘ V' : 'Ctrl V';
+    const a = document.getElementById('dl');
+    a.textContent = 'Download for ' + (os === 'mac' ? 'Mac' : 'Windows');
+    a.href = LINKS[os];
+  }
+  function cp() {
+    const b = document.getElementById('cp');
+    const ok = () => { b.textContent = 'Copied!'; b.classList.add('done'); setTimeout(() => { b.textContent = 'Copy pack link'; b.classList.remove('done'); }, 2500); };
+    const fallback = () => { const t = document.createElement('textarea'); t.value = PACK; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); ok(); };
+    if (navigator.clipboard) navigator.clipboard.writeText(PACK).then(ok, fallback); else fallback();
+  }
+  const ua = navigator.userAgent + ' ' + (navigator.userAgentData ? navigator.userAgentData.platform : navigator.platform);
+  show(/Win/i.test(ua) ? 'win' : 'mac');
+  fetch('https://api.github.com/repos/PrismLauncher/PrismLauncher/releases/latest').then(r => r.json()).then(rel => {
+    const find = re => (rel.assets || []).find(x => re.test(x.name));
+    const m = find(/macOS-[\d.]+\.dmg$/), w = find(/Windows-MinGW-w64-Setup-[\d.]+\.exe$/);
+    if (m) LINKS.mac = m.browser_download_url;
+    if (w) LINKS.win = w.browser_download_url;
+    show(cur);
+  }).catch(() => {});
+</script>
+</body>
+</html>
