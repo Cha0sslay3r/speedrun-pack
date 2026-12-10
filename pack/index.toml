@@ -5,6 +5,11 @@ file = "config/jade/jade.json"
 hash = "1ca9f85920b01d55a3ab38c996a809360335ca85a01663e34852e150e73ce8ce"
 
 [[files]]
+file = "mods/ambientsounds.pw.toml"
+hash = "9a2153e2ee76ee01945430871170871f068ad2486c19fd7088588d6ab8a323fb"
+metafile = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "cf920ca5d3cebd598fde2ed7467dcb69e086c6ecb9ce73791b83aac457122afa"
 metafile = true
@@ -27,6 +32,11 @@ metafile = true
 [[files]]
 file = "mods/controlling.pw.toml"
 hash = "847ffe72cd2164b64b975dd571a0d3305cd2243eb9aee1a78b29517e7793a694"
+metafile = true
+
+[[files]]
+file = "mods/creativecore.pw.toml"
+hash = "9e1bd106a987f367c5c2de40f5c2eefc55bd0ae7a6e2905790fbc7ae105a5427"
 metafile = true
 
 [[files]]
@@ -55,8 +65,18 @@ hash = "9e28c402bd0f43042deaa72b6565458dd9a36091210f24f3ea6fb53c4fc1a845"
 metafile = true
 
 [[files]]
+file = "mods/face-of-horror.pw.toml"
+hash = "62e5589d6673f497e857572777cb06465903e4d27e585bd74e72034aa93c2622"
+metafile = true
+
+[[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "efee731d2b7209b53c9165c0587db88ae45df8e5d9b1bc2491261ad35a342064"
+metafile = true
+
+[[files]]
+file = "mods/from-the-fog.pw.toml"
+hash = "28b2e95f77008eb50237e0ce9c0cdfa3709229e29bcca6a78342d943b139aa66"
 metafile = true
 
 [[files]]
@@ -72,6 +92,11 @@ metafile = true
 [[files]]
 file = "mods/jei.pw.toml"
 hash = "6a63e2d5224999b41db3ad5ffc07e303a99c23c09c33263499498334cc38b78c"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "de02841975dd7fe356ca1f64ccbc0c582c16af8dedc4d3b71058f890e2bccaf9"
 metafile = true
 
 [[files]]
@@ -110,6 +135,11 @@ hash = "9b2c2f1cb51b75d3c5f6a17c0d0d26dcd07152e971e25e401aa75dbed21fffeb"
 metafile = true
 
 [[files]]
+file = "mods/reworked-locator-bar.pw.toml"
+hash = "45423415d961a51290722d138bb45766d9a65f0e7e9e622ef6a9c20610df54ed"
+metafile = true
+
+[[files]]
 file = "mods/searchables.pw.toml"
 hash = "469f776ea921b2a690104fabe66543b8bb9aac64ab6ebafb239a73b251ece0a3"
 metafile = true
@@ -132,6 +162,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "acba933fa83c639a567ed63cc3117581cdf8cb1c92c22c23087bcaddccd9f6ae"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "f59ae1006fb4bce3f1969d17f64cf923aab125b64ab82d2b31c0039d5ad74284"
 metafile = true
 
 [[files]]

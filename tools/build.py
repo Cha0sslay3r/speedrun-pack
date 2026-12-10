@@ -12,7 +12,7 @@ if os.path.isdir(OUT): shutil.rmtree(OUT)
 os.makedirs(os.path.join(OUT,'mods'))
 index=[]
 for slug,m in sorted(mods.items()):
-    side='both' if slug=='simple-voice-chat' else 'client'
+    side='both' if slug=='simple-voice-chat' or m.get('side')=='both' else 'client'
     meta='name = %s\nfilename = %s\nside = %s\n\n[download]\nurl = %s\nhash-format = "sha512"\nhash = %s\n'%(q(slug),q(m['file']),q(side),q(m['url']),q(m['sha512']))
     meta+='\n[update.modrinth]\nmod-id = %s\nversion = %s\n'%(q(m['project']),q(m['vid']))
     n='mods/%s.pw.toml'%slug; open(os.path.join(OUT,n),'w').write(meta); index.append((n,True,False))

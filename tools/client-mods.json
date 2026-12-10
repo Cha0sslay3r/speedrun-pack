@@ -346,5 +346,71 @@
   "client": "required",
   "server": "required",
   "wanted": false
+ },
+ "from-the-fog": {
+  "project": "p1WH6sHr",
+  "version": "1.11.4",
+  "vid": "gDKI1sC1",
+  "file": "From-The-Fog-Forge-Fabric-26.3-v1.11.4.jar",
+  "url": "https://cdn.modrinth.com/data/p1WH6sHr/versions/gDKI1sC1/From-The-Fog-Forge-Fabric-26.3-v1.11.4.jar",
+  "sha1": "6829e5682690e8ed0529390ead52857c94e43d84",
+  "sha512": "843f3ef94b838bd4650864b7853aed032c2fb9c2df288cc49090270f7a2be1e2b3fc2b75408c676d76b353b1d6facc921bf917216ff705780a309739ada6c1df",
+  "side": "both"
+ },
+ "face-of-horror": {
+  "project": "LWhRxaou",
+  "version": "3.3",
+  "vid": "khW0Btao",
+  "file": "faceofhorror-3.3-fabric-26.x.jar",
+  "url": "https://cdn.modrinth.com/data/LWhRxaou/versions/khW0Btao/faceofhorror-3.3-fabric-26.x.jar",
+  "sha1": "2fd841d16f435693028a88edfbd7988f8817ffdc",
+  "sha512": "83d18c5c0ac9d853cb74d28f2405f720dabb217e989229750c9ae8bc18f7c1ff63e07d5d3e97be0211317d3e26ff1e4fa9c9a1ee035b21733481afcd37052942",
+  "side": "both"
+ },
+ "reworked-locator-bar": {
+  "project": "BD7N7OcY",
+  "version": "1.3.0+26.3.x-fabric",
+  "vid": "QEMC2SdO",
+  "file": "LocatorBar-fabric-1.3.0+26.3.x.jar",
+  "url": "https://cdn.modrinth.com/data/BD7N7OcY/versions/QEMC2SdO/LocatorBar-fabric-1.3.0%2B26.3.x.jar",
+  "sha1": "83a9b13f15738afddf4b6c9aa9040d9393d49088",
+  "sha512": "2a026dc7a9dd9cebeefcabf9c81c2137e0a305179d3b61bcbd2b83116fa40454157e31361b3a0eb591ebdf3d732e7e0084a4f5fb076712464d0affe3599191d5",
+  "side": "both"
+ },
+ "lambdynamiclights": {
+  "project": "yBW8D80W",
+  "version": "4.13.1+26.3",
+  "vid": "psn1Sf1S",
+  "file": "lambdynamiclights-4.13.1+26.3.jar",
+  "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/psn1Sf1S/lambdynamiclights-4.13.1%2B26.3.jar",
+  "sha1": "55f32468fa1d515a637a65688bc02e03f35d329d",
+  "sha512": "c65af11f91ac026e2c88030ccee91bbd9c40f35c5b9945aad845bf7d2b7277340332898f65f11bcb9ec09a8e026ab08eb3da279eddbcc11e0144c66d3d2240e6"
+ },
+ "sound-physics-remastered": {
+  "project": "qyVF9oeo",
+  "version": "fabric-1.5.5+26.3",
+  "vid": "JETFdFk8",
+  "file": "sound-physics-remastered-fabric-1.5.5+26.3.jar",
+  "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/JETFdFk8/sound-physics-remastered-fabric-1.5.5%2B26.3.jar",
+  "sha1": "10720a0e64351341afced0dbb07cbcda6fb6ec10",
+  "sha512": "fc3ef434e742216b8f7bd6ba69de83d982e3d7a7494176f2dd96e67eaf705c1bb839f1d775d5e420d39e081e0a5c4d5d4887bbced2966b1e1f4c8a396490861e"
+ },
+ "ambientsounds": {
+  "project": "fM515JnW",
+  "version": "6.3.11",
+  "vid": "LFUkYKC1",
+  "file": "AmbientSounds_FABRIC_v6.3.11_mc26.3.jar",
+  "url": "https://cdn.modrinth.com/data/fM515JnW/versions/LFUkYKC1/AmbientSounds_FABRIC_v6.3.11_mc26.3.jar",
+  "sha1": "fff553cf5aef69026b1b25d1435da39e9097a2f3",
+  "sha512": "bd042fec99c1178f5521166f4a0284a2d5d9780e43a20404b62933f3870bfa957ec30c038173df14ce615b095e73b5a78484a416d8b02c8aeadf2973f53426d0"
+ },
+ "creativecore": {
+  "project": "OsZiaDHq",
+  "version": "2.14.25",
+  "vid": "pB8O6fTf",
+  "file": "CreativeCore_FABRIC_v2.14.25_mc26.3.jar",
+  "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/pB8O6fTf/CreativeCore_FABRIC_v2.14.25_mc26.3.jar",
+  "sha1": "4d28a1ccab6a6d6709472ee3fb23c6e06f291830",
+  "sha512": "850a061691e57815ba9ab5df9c6ff2ab2a452496660059fec0c6fdeb10cee18b3fd67b3f7b7c5aea5725db5da1df2df68a0b5d9cc04c0ba251524aabac2f4890"
  }
 }

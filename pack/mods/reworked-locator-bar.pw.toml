@@ -1,0 +1,12 @@
+name = "reworked-locator-bar"
+filename = "LocatorBar-fabric-1.3.0+26.3.x.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BD7N7OcY/versions/QEMC2SdO/LocatorBar-fabric-1.3.0%2B26.3.x.jar"
+hash-format = "sha512"
+hash = "2a026dc7a9dd9cebeefcabf9c81c2137e0a305179d3b61bcbd2b83116fa40454157e31361b3a0eb591ebdf3d732e7e0084a4f5fb076712464d0affe3599191d5"
+
+[update.modrinth]
+mod-id = "BD7N7OcY"
+version = "QEMC2SdO"
