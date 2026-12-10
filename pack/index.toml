@@ -65,18 +65,8 @@ hash = "9e28c402bd0f43042deaa72b6565458dd9a36091210f24f3ea6fb53c4fc1a845"
 metafile = true
 
 [[files]]
-file = "mods/face-of-horror.pw.toml"
-hash = "62e5589d6673f497e857572777cb06465903e4d27e585bd74e72034aa93c2622"
-metafile = true
-
-[[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "efee731d2b7209b53c9165c0587db88ae45df8e5d9b1bc2491261ad35a342064"
-metafile = true
-
-[[files]]
-file = "mods/from-the-fog.pw.toml"
-hash = "28b2e95f77008eb50237e0ce9c0cdfa3709229e29bcca6a78342d943b139aa66"
 metafile = true
 
 [[files]]

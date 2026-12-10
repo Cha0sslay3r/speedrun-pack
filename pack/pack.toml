@@ -1,12 +1,12 @@
 name = "Speedrun Server"
 author = "Anant"
-version = "2.0.0"
+version = "2.1.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "80308aaebd110353ee1890470b1b086992e507b9d661dfd52264a5bd467f5b4a"
+hash = "fc1b3d43371fab8ff3385c9dbe94c9904a0fb32490e857e915834ea88bcd7730"
 
 [versions]
 minecraft = "26.3"
